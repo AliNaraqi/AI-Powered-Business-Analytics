@@ -1,0 +1,5 @@
+agent-framework-ollama==1.0.0b261112
+python-dotenv>=1.0.0
+streamlit>=1.52.0
+pandas>=2.2.0
+plotly>=6.0.0
