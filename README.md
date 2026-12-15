@@ -1,4 +1,4 @@
-# Business Analytics Copilot
+# Business Analytics
 
 A local Streamlit app that answers natural-language questions over the Olist CSVs with a Microsoft Agent Framework agent, read-only SQLite, and Plotly charts. It displays the generated SQL and the exact returned rows alongside each supported answer. Model inference runs locally through Ollama
 
